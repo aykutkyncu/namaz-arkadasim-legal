@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Gizlilik Politikası</h1>
-  <p class="muted">Namaz Arkadaşım (iOS ve Android) · Son güncelleme: 26 Ekim 2026</p>
+  <p class="muted">Namaz Arkadaşım (iOS ve Android) · Son güncelleme: 9 Aralık 2026</p>
 
   <div class="card">
     <strong>Kısaca:</strong> Hesap açmanız gerekmez. Reklam ya da takip yoktur; iOS sürümünde kullanım analitiği de yoktur, yalnızca çökme raporları toplanır.
@@ -33,6 +33,7 @@
   <table>
     <tr><th>Veri</th><th>Neden</th><th>Gönderildiği yer</th></tr>
     <tr><td>Konum (enlem/boylam)</td><td>Namaz vakitleri, kıble yönü ve hava durumu</td><td>Aladhan (namaz vakitleri), Open-Meteo (hava durumu)</td></tr>
+    <tr><td>Dua Zinciri'nde paylaştığınız dua talepleri (ve isterseniz yazdığınız ad)</td><td>Talebi diğer kullanıcılara göstermek, "amin" ve şikâyetleri saymak</td><td>Sunucumuz (Supabase); siz silene kadar ya da kurallara aykırıysa kaldırılana kadar</td></tr>
     <tr><td>Hocaya Sor soruları ve rüya anlatımları</td><td>Yapay zekâ cevabı üretmek</td><td>Sunucumuzdaki fonksiyon (Supabase) üzerinden Google Gemini</td></tr>
     <tr><td>Satın alma</td><td>Premium abonelik</td><td>Apple App Store / Google Play</td></tr>
     <tr><td>Çökme raporları (iOS ve Android)</td><td>Uygulamanın neden kapandığını bulup düzeltmek</td><td>Google Firebase Crashlytics</td></tr>
@@ -47,6 +48,9 @@
 
   <h2>Hocaya Sor ve Rüya Tabiri</h2>
   <p>Yazdığınız metin, cevap üretilmesi için Google Gemini'ye iletilir. Sorularınızı kimliğinizle eşleştirmeyiz ve kendi sunucumuzda saklamayız. Kötüye kullanımı önlemek için yalnızca günlük soru sayısı, cihaz kimliğinin ve IP adresinin geri döndürülemez karması (hash) ile birlikte en fazla 2 gün tutulur. Google'ın bu verileri nasıl işlediği için <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na bakabilirsiniz. Lütfen sorularınıza ad, telefon numarası gibi kişisel bilgiler yazmayın. Sohbet geçmişi yalnızca telefonunuzda tutulur; "Gizli sohbet" açıkken hiç kaydedilmez. Cevaplar bilgi amaçlıdır, fetva yerine geçmez.</p>
+
+  <h2>Dua Zinciri</h2>
+  <p>Dua Zinciri'nde paylaştığınız talepler uygulamayı kullanan herkese açıktır. Talep metni, isterseniz yazdığınız ad ve paylaşım zamanı sunucumuzda (Supabase) saklanır. Sizi tanımak için yalnızca cihaz kimliğinin geri döndürülemez karması (hash) tutulur; bu sayede kendi talebinizi silebilir, bir talebe yalnızca bir kez "amin" diyebilirsiniz. Telefon, e-posta ve bağlantı içeren talepler kabul edilmez; lütfen kişisel bilgi yazmayın. Kurallara aykırı talepler şikâyet üzerine incelenip kaldırılır. Paylaştığınız bir talebi istediğiniz zaman uygulamadan silebilirsiniz; silinen talep sunucudan da kalıcı olarak silinir.</p>
 
   <h2>Satın almalar</h2>
   <p>Premium abonelik Apple veya Google üzerinden yapılır. Ödeme bilgileriniz bize ulaşmaz; uygulama yalnızca aboneliğin etkin olup olmadığını öğrenir. Aboneliğinizi telefonunuzun ayarlarından yönetebilir veya iptal edebilirsiniz.</p>
