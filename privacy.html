@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Gizlilik Politikası</h1>
-  <p class="muted">Namaz Arkadaşım (iOS ve Android) · Son güncelleme: 26 Aralık 2026</p>
+  <p class="muted">Namaz Arkadaşım (iOS ve Android) · Son güncelleme: 2 Ocak 2027</p>
 
   <div class="card">
     <strong>Kısaca:</strong> Hesap açmanız gerekmez. Reklam ya da takip yoktur; iOS sürümünde kullanım analitiği de yoktur, yalnızca çökme raporları toplanır.
@@ -39,8 +39,9 @@
     <tr><td>Çökme raporları (iOS ve Android)</td><td>Uygulamanın neden kapandığını bulup düzeltmek</td><td>Google Firebase Crashlytics</td></tr>
     <tr><td>Anonim cihaz kimliği ve IP adresi (karma olarak)</td><td>Hocaya Sor'da günlük kötüye kullanım sınırı</td><td>Sunucumuz (Supabase); 2 gün içinde silinir</td></tr>
     <tr><td>Uygulama kullanım istatistikleri (yalnızca Android)</td><td>Hataları bulup düzeltmek, uygulamayı iyileştirmek</td><td>Google Firebase (Analytics, Crashlytics)</td></tr>
+    <tr><td>Cihaz kimlikleri: Firebase'in uygulama kurulumuna verdiği kimlik (iOS ve Android) ve Android reklam kimliği (yalnızca Android)</td><td>Kullanım istatistikleri, çökme raporları ve Android'de duyuru bildirimleri</td><td>Google Firebase (Analytics, Crashlytics, Cloud Messaging)</td></tr>
   </table>
-  <p>Çökme raporları ve Android'deki Firebase verileri anonimdir: adınız, e-postanız ya da konumunuz gönderilmez; cihaz modeli, işletim sistemi sürümü, hangi ekranların açıldığı ve çökme anındaki teknik bilgiler gibi veriler toplanır. Google'ın bu verileri nasıl işlediği için <a href="https://firebase.google.com/support/privacy">Firebase gizlilik sayfası</a>'na bakabilirsiniz.</p>
+  <p>Çökme raporlarında ve Android'deki Firebase verilerinde adınız, e-postanız ya da telefonunuzun konum bilgisi (GPS) gönderilmez; cihaz modeli, işletim sistemi sürümü, hangi ekranların açıldığı ve çökme anındaki teknik bilgiler gibi veriler toplanır. Firebase bu verileri, uygulama kurulumuna verdiği bir kimlikle, Android'de ayrıca cihazın reklam kimliğiyle birlikte işler. Android'de reklam kimliğinizi telefonunuzun ayarlarındaki Google → Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz. Google'ın bu verileri nasıl işlediği için <a href="https://firebase.google.com/support/privacy">Firebase gizlilik sayfası</a>'na bakabilirsiniz.</p>
   <p>Kur'an metni ve sesleri (AlQuran Cloud, Islamic Network), ezan sesleri (Aladhan) ve zekât hesaplayıcıdaki altın ve döviz kurları (gold-api, Frankfurter) indirilirken kişisel bir veri gönderilmez.</p>
 
   <h2>Konum</h2>
@@ -59,7 +60,7 @@
   <p>Kaza ve oruç sayıları, namaz kayıtları, zikirler, kayıtlı ayet ve dualar, alışkanlıklar ve ayarlar yalnızca cihazınızda durur. "Yedekleme" ile oluşturduğunuz dosya da sizin seçtiğiniz yere (ör. iCloud Drive) kaydedilir; bize gönderilmez. Uygulamayı silmek bu verilerin tamamını siler.</p>
 
   <h2>Bildirimler</h2>
-  <p>Ezan ve hatırlatma bildirimleri telefonunuzda planlanır; bildirim için herhangi bir sunucuya veri gönderilmez.</p>
+  <p>Ezan ve hatırlatma bildirimleri telefonunuzda planlanır; bunun için herhangi bir sunucuya veri gönderilmez. Android'de ara sıra gönderdiğimiz duyuru bildirimleri Google Firebase Cloud Messaging üzerinden iletilir; bunun için Firebase, uygulama kurulumunuza ait bir bildirim kimliği kullanır.</p>
 
   <h2>Çocuklar</h2>
   <p>Uygulama her yaşa uygundur ve bilerek çocuklardan kişisel veri toplamaz.</p>
